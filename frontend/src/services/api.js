@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:3001/api',
+  baseURL: 'https://ai-resume-platform-bk13.onrender.com/api',
   timeout: 30000,
 });
 
